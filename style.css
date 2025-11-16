@@ -1,0 +1,113 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Lato', sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-image: url("./docs/huckleberry-desktop.png");
+  background-size: fit;
+  background-repeat: no-repeat;
+}
+
+/* Add styles here! */
+:root {
+  /* Font sizes required to meet design brief */
+  --font-size-sm: 1rem;
+  --font-size-med: 1.25rem;
+  --font-size-lg: 1.5rem;
+  --font-size-xl: 2rem;
+
+  /* Spacing sizes required to meet design brief */
+  --size-xxs: 8px;
+  --size-xs: 16px;
+  --size-s: 24px;
+  --size-m: 32px;
+  --size-lg: 48px;
+  --size-xl: 64px;
+  --size-2xl: 96px;
+  --size-3xl: 128px;
+
+  /* Colour palette */
+  --green-theme: hsl(160deg, 100%, 30%);
+  --gold-light-theme: hsl(45deg, 100%, 50%);
+  --gold-dark-theme:  hsl(45deg, 100%, 40%);
+  --black: hsl(0deg, 0%, 0%);
+  --grey-very-dark: hsl(0deg, 0%, 10%); 
+  --grey-dark: hsl(0deg, 0%, 30%);
+  --grey-med: hsl(0deg, 0%, 40%);
+  --grey-light: hsl(0deg, 0%, 60%);
+  --white: hsl(0deg, 0%, 100%);
+}
+
+header {
+  width: 100%;
+  margin-bottom: calc(var(--size-3xl) + var(--size-m));
+}
+
+header .max-width-wrapper {
+  padding-top: calc(3 * var(--size-lg));
+  padding-left: calc(4 * var(--size-3xl) + var(--size-s));
+}
+
+.title {
+  font-size: calc(2.5 * var(--font-size-lg));
+  font-weight: bold;
+  color: var(--black);
+  margin-bottom: calc(var(--size-3xl) + var(--size-m));
+}
+
+.intro-chunk {
+  width: calc(7 * var(--size-3xl));
+}
+
+.intro-chunk p {
+  font-size: calc(var(--font-size-lg) + var(--font-size-sm));
+  color: var(--black);
+}
+
+.intro-chunk strong { 
+  color: var(--green-theme);
+}
+
+main .max-width-wrapper{
+  width: 2550px;
+  padding-left: calc(4 * var(--size-3xl) - var(--size-m));
+  padding-top: var(--size-3xl);
+  padding-bottom: var(--size-2xl);
+  background-color: var(--grey-med);
+  border-top: var(--size-xs) solid var(--grey-light);
+
+}
+
+.card {
+  width: calc(12 * var(--size-3xl) + var(--size-xl));
+  background: var(--white);
+  border-bottom: var(--size-xs) solid var(--grey-light);
+  padding: var(--size-lg);
+  padding-top: var(--size-xxs);
+}
+
+.indented-heading {
+  width: fit-content;
+  font-size: calc(2.5 * var(--font-size-lg));
+  padding: var(--size-s) var(--size-m); 
+  padding-top: var(--size-xs);
+  background-color: var(--gold-light-theme);
+  border-bottom: var(--size-xs) solid var(--gold-dark-theme);
+  margin-top: var(--size-xxs);
+  margin-left: calc(-1 * var(--size-xl) - var(--size-s));
+  /* transform: translateX(calc(-1 * var(--size-xl) - var(--size-s))); */
+}
+
+.card p {
+  font-size: calc(var(--font-size-lg) + var(--font-size-med));
+}
+
